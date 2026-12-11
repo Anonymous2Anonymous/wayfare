@@ -1,0 +1,96 @@
+{
+  "bids": [
+    {
+      "price_r": {
+        "n": 9016,
+        "d": 509
+      },
+      "price": "17.7131631",
+      "amount": "1249.9999989"
+    },
+    {
+      "price_r": {
+        "n": 1185,
+        "d": 67
+      },
+      "price": "17.6865672",
+      "amount": "2499.9999988"
+    },
+    {
+      "price_r": {
+        "n": 332,
+        "d": 19
+      },
+      "price": "17.4736842",
+      "amount": "9999.9999996"
+    },
+    {
+      "price_r": {
+        "n": 1,
+        "d": 2147483647
+      },
+      "price": "0.0000000",
+      "amount": "0.0000002"
+    }
+  ],
+  "asks": [
+    {
+      "price_r": {
+        "n": 13772,
+        "d": 775
+      },
+      "price": "17.7703226",
+      "amount": "71.0271234"
+    },
+    {
+      "price_r": {
+        "n": 78004,
+        "d": 4383
+      },
+      "price": "17.7969427",
+      "amount": "150.0000000"
+    },
+    {
+      "price_r": {
+        "n": 56335,
+        "d": 3128
+      },
+      "price": "18.0099105",
+      "amount": "600.0000000"
+    },
+    {
+      "price_r": {
+        "n": 1000000,
+        "d": 7123
+      },
+      "price": "140.3902850",
+      "amount": "25.0000000"
+    },
+    {
+      "price_r": {
+        "n": 5000000,
+        "d": 2799
+      },
+      "price": "1786.3522687",
+      "amount": "16.0000000"
+    },
+    {
+      "price_r": {
+        "n": 5000000,
+        "d": 317
+      },
+      "price": "15772.8706625",
+      "amount": "8.0000000"
+    }
+  ],
+  "base": {
+    "asset_type": "credit_alphanum4",
+    "asset_code": "USDC",
+    "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN"
+  },
+  "counter": {
+    "asset_type": "credit_alphanum4",
+    "asset_code": "ZARZ",
+    "asset_issuer": "GAROH4EV3WVVTRQKEY43GZK3XSRBEYETRVZ7SVG5LHWOAANSMCTJBB3U"
+  }
+}
